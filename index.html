@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>MineTableau</title>
+  </head>
+  <body>
+    <div class="dashboard-header">
+      <div>
+        <h1>MineTableau</h1>
+        <p class="subtitle">
+          Performance overview · <span id="current-date"></span>
+        </p>
+      </div>
+      <div class="period-badge">Q2 2025</div>
+    </div>
+
+    <div class="summary-cards" id="summary-cards"></div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th data-tooltip="Correo del agente">Agent</th>
+            <th data-tooltip="Total de llamadas tomadas">Total interactions</th>
+            <th data-tooltip="Encuestas recibidas en el periodo">
+              Total surveys
+            </th>
+            <th data-tooltip="Encuestas con calificación negativa">
+              Neg surveys
+            </th>
+            <th data-tooltip="Porcentaje de satisfacción (CSAT)">Target</th>
+            <th data-tooltip="CSATs necesarios para recuperar DSATs">STT</th>
+            <th data-tooltip="Interacciones no atendidas">
+              Missed interactions
+            </th>
+            <th data-tooltip="Porcentaje de llamadas declinadas">
+              Decline rate
+            </th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
