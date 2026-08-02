@@ -17,13 +17,40 @@
       <div class="period-badge">Q2 2025</div>
     </div>
 
+    <form class="agent-form" id="agent-form">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="agent-total-interactions">Total interactions</label>
+          <input type="number" id="agent-total-interactions" min="0" required />
+        </div>
+        <div class="form-field">
+          <label for="agent-total-surveys">Total surveys</label>
+          <input type="number" id="agent-total-surveys" min="0" required />
+        </div>
+        <div class="form-field">
+          <label for="agent-negative-surveys">Negative surveys</label>
+          <input type="number" id="agent-negative-surveys" min="0" required />
+        </div>
+        <div class="form-field">
+          <label for="agent-missed-interactions">Missed interactions</label>
+          <input
+            type="number"
+            id="agent-missed-interactions"
+            min="0"
+            required
+          />
+        </div>
+      </div>
+      <button type="submit" class="btn-add">Add agent</button>
+    </form>
+
     <div class="summary-cards" id="summary-cards"></div>
 
     <div class="table-wrapper">
       <table>
         <thead>
           <tr>
-            <th data-tooltip="Correo del agente">Agent</th>
+            <th data-tooltip="Identificador del agente">Agent</th>
             <th data-tooltip="Total de llamadas tomadas">Total interactions</th>
             <th data-tooltip="Encuestas recibidas en el periodo">
               Total surveys
@@ -39,6 +66,7 @@
             <th data-tooltip="Porcentaje de llamadas declinadas">
               Decline rate
             </th>
+            <th></th>
           </tr>
         </thead>
         <tbody id="table-body"></tbody>
